@@ -29,27 +29,27 @@ I have hands-on experience with Google Cloud Platform, Terraform, Linux systems,
 
 Google Cloud Platform (GCP) · AWS · Compute Engine · VPC · IAM
 
-**⚙️Automation & Scripting**
+**⚙️ Automation & Scripting**
 
 Terraform (IaC) · PowerShell · Python · Linux CLI · Startup Scripts
 
-**💻Operating Systems**
+**💻 Operating Systems**
 
 Linux · Windows · Basic System Administration
 
-**Networking**
+**🌐 Networking**
 
 TCP/IP · DNS · DHCP · Subnets · Routes · Network Troubleshooting
 
-**🔧Tools & Technologies**
+**🔧 Tools & Technologies**
 
 Git · Docker Fundamentals · Visual Studio · SQL Server
 
 ---
 
-## 🚀Projects
+## 🚀 Projects
 
-### ☁️[Automated GCP Web Infrastructure](https://github.com/eman-portfolio/Automated-GCP-Web-Infrastructure-using-Terraform)
+### ☁️ [Automated GCP Web Infrastructure](https://github.com/eman-portfolio/Automated-GCP-Web-Infrastructure-using-Terraform)
 
 **Technologies:** Google Cloud Platform · Terraform · Linux · Nginx
 
@@ -66,7 +66,7 @@ Git · Docker Fundamentals · Visual Studio · SQL Server
 
 ---
 
-### 🔐Block Scrambling Video Encryption
+### 🔐 Block Scrambling Video Encryption
 
 **Graduation Project | MATLAB · Python · DWT · Chaotic Encryption**
 
@@ -76,7 +76,7 @@ Git · Docker Fundamentals · Visual Studio · SQL Server
 
 ---
 
-### 🗄️Medical Appointment System
+### 🗄️ Medical Appointment System
 
 **Technologies:** Oracle APEX · SQL · Database Design
 
@@ -86,7 +86,7 @@ Git · Docker Fundamentals · Visual Studio · SQL Server
 
 ---
 
-## 💼Professional Experience
+## 💼 Professional Experience
 
 **Cloud Engineer Trainee | Tuwaiq Academy**
 
@@ -114,7 +114,7 @@ Git · Docker Fundamentals · Visual Studio · SQL Server
 
 ---
 
-## 🏅Certifications
+## 🏅 Certifications
 
 - Google Cloud Associate Cloud Engineer (2026–2029)
 - AWS Certified Cloud Practitioner (2026)
@@ -123,7 +123,7 @@ Git · Docker Fundamentals · Visual Studio · SQL Server
 
 ---
 
-## 🎓Education
+## 🎓 Education
 
 **Princess Nourah bint Abdulrahman University**
 
