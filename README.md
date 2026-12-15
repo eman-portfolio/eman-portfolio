@@ -1,5 +1,5 @@
 
-<h1 align="center"> Eman Mohammed Almutairi </h1>
+<h1 align="center">Eman Mohammed Almutairi </h1>
 
 <h3 align="center">Junior Cloud & Platform Engineer</h3>
 
@@ -8,17 +8,14 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/it-eman">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin" />
-  </a>
-  <a href="mailto:Eman.mohammed.sm@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
+  <a href="https://www.linkedin.com/in/it-eman">LinkedIn</a>
+  &nbsp; | &nbsp;
+  <a href="mailto:Eman.mohammed.sm@gmail.com">Email</a>
 </p>
 
 ---
 
-## 👩‍💻 About Me
+## About Me
 
 I'm an Information Technology graduate interested in Cloud Infrastructure, Platform Engineering, and Automation.
 
@@ -26,55 +23,33 @@ I have hands-on experience with Google Cloud Platform, Terraform, Linux systems,
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
-**☁️ Cloud & Infrastructure**
+**Cloud & Infrastructure**
 
-<p>
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Compute_Engine-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/VPC-4285F4?style=flat-square" />
-  <img src="https://img.shields.io/badge/IAM-4285F4?style=flat-square" />
-</p>
+Google Cloud Platform (GCP) · AWS · Compute Engine · VPC · IAM
 
-**⚙️ Automation & Scripting**
+**Automation & Scripting**
 
-<p>
-  <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" />
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-</p>
+Terraform (IaC) · PowerShell · Python · Linux CLI · Startup Scripts
 
-**💻 Operating Systems & Networking**
+**Operating Systems**
 
-<p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/TCP%2FIP-Networking-1572B6?style=flat-square" />
-  <img src="https://img.shields.io/badge/DNS-DHCP-1572B6?style=flat-square" />
-</p>
+Linux · Windows · Basic System Administration
 
-**🔧 Other Tools & Technologies**
+**Networking**
 
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
-</p>
+TCP/IP · DNS · DHCP · Subnets · Routes · Network Troubleshooting
+
+**Tools & Technologies**
+
+Git · Docker Fundamentals · Visual Studio · SQL Server
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### ☁️ Automated GCP Web Infrastructure
-
-<p>
-  <a href="https://github.com/eman-portfolio/Automated-GCP-Web-Infrastructure-using-Terraform">
-    <img src="https://img.shields.io/badge/View_Project-GitHub-181717?style=for-the-badge&logo=github" />
-  </a>
-</p>
+### [Automated GCP Web Infrastructure](https://github.com/eman-portfolio/Automated-GCP-Web-Infrastructure-using-Terraform)
 
 **Technologies:** Google Cloud Platform · Terraform · Linux · Nginx
 
@@ -83,9 +58,15 @@ I have hands-on experience with Google Cloud Platform, Terraform, Linux systems,
 - Organized Terraform configuration across separate files for maintainability and reusability.
 - Automated Nginx web server deployment using startup scripts.
 
+<p align="center">
+  <a href="https://github.com/eman-portfolio/Automated-GCP-Web-Infrastructure-using-Terraform">
+    <img src="https://img.shields.io/badge/VIEW%20PROJECT-333333?style=flat-square&logo=github&logoColor=white" alt="View Project"/>
+  </a>
+</p>
+
 ---
 
-### 🔐 Block Scrambling Video Encryption
+### Block Scrambling Video Encryption
 
 **Graduation Project | MATLAB · Python · DWT · Chaotic Encryption**
 
@@ -95,7 +76,7 @@ I have hands-on experience with Google Cloud Platform, Terraform, Linux systems,
 
 ---
 
-### 🗄️ Medical Appointment System
+### Medical Appointment System
 
 **Technologies:** Oracle APEX · SQL · Database Design
 
@@ -105,7 +86,7 @@ I have hands-on experience with Google Cloud Platform, Terraform, Linux systems,
 
 ---
 
-## 💼 Professional Experience
+## Professional Experience
 
 **Cloud Engineer Trainee | Tuwaiq Academy**
 
@@ -133,11 +114,7 @@ I have hands-on experience with Google Cloud Platform, Terraform, Linux systems,
 
 ---
 
-## 🏅 Certifications
-
-<p>
-  <img src="https://img.shields.io/badge/Google-Associate_Cloud_Engineer-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
-</p>
+## Certifications
 
 - Google Cloud Associate Cloud Engineer (2026–2029)
 - AWS Certified Cloud Practitioner (2026)
@@ -146,24 +123,20 @@ I have hands-on experience with Google Cloud Platform, Terraform, Linux systems,
 
 ---
 
-## 🎓 Education
+## Education
 
 **Princess Nourah bint Abdulrahman University**
 
-Bachelor's Degree in Information Technology | January 2026
+Bachelor's Degree in Information Technology
+
+January 2026
 
 ---
 
-## 📫 Connect With Me
+## Connect With Me
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/it-eman">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:Eman.mohammed.sm@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+- LinkedIn: [Eman Mohammed](https://www.linkedin.com/in/it-eman)
+- Email: [Eman.mohammed.sm@gmail.com](mailto:Eman.mohammed.sm@gmail.com)
 
 ---
 
