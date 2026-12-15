@@ -133,12 +133,6 @@ January 2026
 
 ---
 
-## Connect With Me
-
-- LinkedIn: [Eman Mohammed](https://www.linkedin.com/in/it-eman)
-- Email: [Eman.mohammed.sm@gmail.com](mailto:Eman.mohammed.sm@gmail.com)
-
----
 
 <p align="center">
   <i>Always learning, building, and growing in cloud technology.</i>
