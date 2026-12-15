@@ -47,7 +47,7 @@ Git · Docker Fundamentals · Visual Studio · SQL Server
 
 ---
 
-## Featured Projects
+## Projects
 
 ### [Automated GCP Web Infrastructure](https://github.com/eman-portfolio/Automated-GCP-Web-Infrastructure-using-Terraform)
 
