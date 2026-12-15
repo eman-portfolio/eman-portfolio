@@ -1,4 +1,4 @@
-<h1 align="center”> Eman Mohammed Almutairi</h1>
+<h1 align="center"> Eman Mohammed Almutairi</h1>
 
 <h3 align="center">Junior Cloud & Platform Engineer</h3>
 
@@ -133,4 +133,3 @@ January 2026
 <p align="center">
   <i>Learning, building, and growing in cloud technology.</i>
 </p>
-
